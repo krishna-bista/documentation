@@ -545,13 +545,17 @@ aside.o_page_toc {
     &.o_in_bar_toc {
         $-inset: calc(#{map-get($spacers, 2)} - var(--#{$prefix}dropdown-border-width));
 
-        // Inset from the edges of the bar, with the line of the list in line with the label
+        --#{$prefix}dropdown-spacer: #{map-get($spacers, 2)};
+
+        // Inset from the sides of the bar as far as below it, with the line of the list in line
+        // with the label
         right: $-inset;
         left: $-inset;
 
+        // It ends as far above the bottom of the window as it starts below the bar.
         .o_page_toc_nav {
             padding: map-get($spacers, 2) map-get($spacers, 3);
-            max-height: calc(100dvh - var(--o-headers-height) - #{map-get($spacers, 3)});
+            max-height: calc(100dvh - var(--o-headers-height) - var(--#{$prefix}dropdown-spacer) * 2);
             overflow-y: auto;
         }
     }
