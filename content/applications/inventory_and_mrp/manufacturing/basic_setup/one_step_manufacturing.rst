@@ -67,7 +67,7 @@ starts a timer that keeps track of how long the work order takes to complete.
 
 .. image:: one_step_manufacturing/start-button.png
    :alt: The Start button for an operation on a manufacturing order.
-
+Test
 When the work order is completed, click the :guilabel:`Done` button for that work order. Repeat the
 same process for each work order listed on the *Work Orders* tab.
 
